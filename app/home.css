@@ -4,16 +4,56 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
     
-}
-header{
-    display: flex;
-    margin-top: -263px;
-background-color: rgb(239, 191, 222);
-width: 100%;
-justify-content: center;
-align-items: center;
-gap: 800px;
 
+
+/* HEADER */
+.header {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-block: 0;
+    background-color: #ff69b4;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     position: fixed;   /* 👈 isso fixa no topo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* MENU */
+.menu {
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    gap: 200px;
+    margin-left: 500px;
+    padding: 0;
+}
+
+.menu li {
+    display: inline;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffe4ec;
 }
 
 .cont {
@@ -43,10 +83,10 @@ gap: 800px;
 .sobre {
     font-family: Arial, Helvetica, sans-serif;
     max-width: 550px;
-    margin-top: 500px;
+    margin-top: 270px;
     margin-left: -740px;
     display: flex;
     color: white;
     font-size: 30px;
     font-weight: bold;
-}
+}}
